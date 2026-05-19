@@ -1,0 +1,12 @@
+pandas
+numpy
+seaborn
+matplotlib
+scikit-learn
+#mlflow==2.5.0
+
+
+# conda create -p venv python==3.9 -y --> To create a Environement for project 
+# conda activate venv/ --> Activate venv environemnt
+# pip install -r requirements.txt --> installation packages
+# mlflow ui --> To Open in browser 
